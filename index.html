@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Checkout Calc</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Rice">
+    </head>
+
+    <body>
+        <h1>
+            ==ITEMS==
+        </h1>
+        <p>
+            Fish - 50
+        </p>
+        <p>
+            Chips - 25
+        </p>
+
+        <br>
+
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm()">
+            <label for="userName">User Name:</label>
+            <input type="text" name="userName" id="userName" required>
+
+            <br><br>
+
+            <label for="amountFish">How many Fish?:</label>
+            <input type="number" name="amountFish" id="amountFish" min="0" max="100">
+
+            <br>
+
+            <label for="amountChips">How many Chips?:</label>
+            <input type="number" name="amountChips" id="amountChips" min="0" max="100">
+
+            <br><br>
+
+            <label for="amountMoney">How much Money for Payment?:</label>
+            <input type="number" name="amountMoney" id="amountMoney" min="0" required>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+            <br><br>
+        </form>
+
+        <script src="index.js"></script>
+    </body>
+
+</html>
